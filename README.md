@@ -20,10 +20,10 @@
 <div align="center">
   <a href="https://github.com/YashRaool?tab=followers">
     <img src="https://img.shields.io/github/followers/YashRaool?label=Followers&style=for-the-badge&color=D4AF37&labelColor=000000&logo=github&logoColor=FFFFFF" alt="GitHub Followers" />
-  </a>
+  </a>&nbsp;
   <a href="https://github.com/YashRaool?tab=repositories">
-    <img src="https://img.shields.io/github/stars/YashRaool?label=Total%20Stars&style=for-the-badge&color=D4AF37&labelColor=000000&logo=github&logoColor=CCFF00" alt="GitHub Stars" />
-  </a>
+    <img src="https://img.shields.io/github/stars/YashRaool?label=Total%20Stars&style=for-the-badge&color=D4AF37&labelColor=000000&logo=github&logoColor=FFFFFF" alt="GitHub Stars" />
+  </a>&nbsp;
   <a href="https://github.com/YashRaool">
     <img src="https://komarev.com/ghpvc/?username=YashRaool&label=Profile%20Views&color=D4AF37&style=for-the-badge" alt="Profile Views" />
   </a>
@@ -147,7 +147,7 @@
 
 <div align="center">
   <a href="https://github.com/YashRaool">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=YashRaool&bg_color=000000&color=B8B8B8&line=CCFF00&point=D4AF37&area=true&area_color=D4AF37&title_color=D4AF37&custom_title=Yash%20Raool%27s%20Contribution%20Graph&hide_border=false&border_color=D4AF37&radius=12" alt="GitHub Activity Graph" width="95%" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=YashRaool&bg_color=000000&color=B8B8B8&line=CCFF00&point=D4AF37&area=true&area_color=D4AF37&title_color=D4AF37&custom_title=Yash%20Raool%27s%20Contribution%20Graph&hide_border=false&border_color=D4AF37&radius=12" alt="GitHub Activity Graph" width="100%" />
   </a>
 </div>
 
@@ -164,7 +164,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YashRaool/YashRaool/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YashRaool/YashRaool/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/YashRaool/YashRaool/output/github-contribution-grid-snake-dark.svg" width="95%" />
+    <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/YashRaool/YashRaool/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
 </div>
 
@@ -178,17 +178,21 @@
 <h2 align="center">Connect With Me</h2>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/yashraool/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-D4AF37?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=000000" alt="LinkedIn" />
-  </a>
-  <a href="https://x.com/YashhRaool" target="_blank">
-    <img src="https://img.shields.io/badge/X-D4AF37?style=for-the-badge&logo=x&logoColor=FFFFFF&labelColor=000000" alt="X" />
-  </a>
-  <a href="https://www.instagram.com/yashhh.raool/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-D4AF37?style=for-the-badge&logo=instagram&logoColor=FFFFFF&labelColor=000000" alt="Instagram" />
-  </a>
+  <a href="https://www.linkedin.com/in/yashraool/">
+    <img src="./.github/icons/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" />
+  </a>&nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/YashhRaool">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./.github/icons/x-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./.github/icons/x-light.svg" />
+      <img src="./.github/icons/x-dark.svg" width="32" height="32" alt="X" title="X" />
+    </picture>
+  </a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.instagram.com/yashhh.raool/">
+    <img src="./.github/icons/instagram.svg" width="32" height="32" alt="Instagram" title="Instagram" />
+  </a>&nbsp;&nbsp;&nbsp;
   <a href="mailto:yashhraool9@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D4AF37?style=for-the-badge&logo=gmail&logoColor=CCFF00&labelColor=000000" alt="Email" />
+    <img src="./.github/icons/gmail.svg" width="34" height="32" alt="Gmail" title="Gmail" />
   </a>
 </div>
 
